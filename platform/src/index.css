@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(248, 248, 244, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-charcoal-700: rgba(23, 27, 29, 1);
+  --color-charcoal-800: rgba(18, 21, 22, 1);
+  --color-brown-600: rgba(65, 47, 35, 1);
+
+  --color-success: rgba(33, 128, 141, 1);
+  --color-warning: rgba(168, 75, 47, 1);
+  --color-error: rgba(192, 21, 47, 1);
+  --color-info: rgba(98, 108, 113, 1);
+}
+
+@layer base {
+  html { font-family: theme('fontFamily.grotesk'); }
+  body { @apply bg-cream-50 text-slate-900 antialiased; }
+}
