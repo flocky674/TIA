@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@headlessui/react": "^2.2.9",
+    "@n8n/chat": "^0.59.1",
     "@radix-ui/react-popover": "^1.1.15",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",

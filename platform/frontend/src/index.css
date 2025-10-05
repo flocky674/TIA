@@ -2,6 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer utilities {
+  .bg-gradient-radial {
+    background: radial-gradient(circle, var(--tw-gradient-stops));
+  }
+}
+
 :root {
   --color-teal-500: rgba(33, 128, 141, 1);
   --color-cream-50: rgba(252, 252, 249, 1);
